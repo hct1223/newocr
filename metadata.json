@@ -1,0 +1,7 @@
+{
+  "name": "智识OCR (Zhishi OCR) Enterprise Platform",
+  "description": "A world-class enterprise-grade document AI and OCR management platform featuring batch processing, dataset management, model training, and seamless system integrations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
